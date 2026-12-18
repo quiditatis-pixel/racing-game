@@ -4,6 +4,13 @@
 
 试玩：https://quiditatis-pixel.github.io/racing-game/
 
+## Telegram
+
+已接入 Telegram Web App：在 Telegram 内打开时自动全屏、配色跟随游戏主题，下载按钮隐藏（Telegram 内不支持下载）；在普通浏览器里打开则完全不变。
+
+- 入口：https://quiditatis-pixel.github.io/racing-game/
+- 机器人需在 BotFather 里建好后，把菜单按钮（Menu Button）指向上面这个链接。
+
 ## 玩法
 
 - 第三人称追尾视角，滨海公路赛道，六车同场跑 3 圈
@@ -23,7 +30,7 @@
 
 ## 技术
 
-- 单个 `index.html`，Canvas 2D 渲染，零外部依赖，不联网
+- 单个 `index.html`，Canvas 2D 渲染；为支持 Telegram Web App 引入了 telegram-web-app.js（telegram.org），加载失败时游戏仍可正常运行
 - 直接双击 `index.html` 或用任意静态服务器打开即可（例如 `python -m http.server 8000`）
 - 素材全部为程序生成的几何图形与配色，无第三方资源
 
